@@ -39,7 +39,7 @@
     "@dev-build-deploy/commit-it": "^2",
     "@dev-build-deploy/diagnose-it": "^1",
     "@octokit/request-error": "^7",
-    "commander": "^12",
+    "commander": "^15",
     "simple-git": "^3"
   },
   "devDependencies": {
